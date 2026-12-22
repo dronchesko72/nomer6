@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космические экспедиции</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="space-theme">
+    <main class="container py-4">
+        <nav class="mb-4">
+            <a href="font.html" class="btn btn-outline-primary">Связь и данные экипажа</a>
+        </nav>
+
+        <section class="space-hero rounded-4 p-3 p-md-5">
+            <h1 class="h3 text-center mb-4">Космические экспедиции</h1>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/1.png" class="card-img-top img-fluid" alt="Исследовательский корабль на орбите">
+
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Орбитальный маршрут</h2>
+
+                            <p class="card-text">
+                                Экспедиция изучает атмосферу голубой планеты и передаёт
+                                данные на Землю.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="btn btn-primary mt-auto align-self-start"
+                                data-bs-toggle="modal"
+                                data-bs-target="#spaceModal"
+                            >
+                                Открыть форму
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/2.png" class="card-img-top img-fluid" alt="Яркая туманность в космосе">
+
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Туманность Орион</h2>
+
+                            <p class="card-text">
+                                В этой области рождаются новые звёзды, а свет проходит
+                                сквозь облака газа.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="btn btn-primary mt-auto align-self-start"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#spaceTwo"
+                                aria-expanded="false"
+                                aria-controls="spaceTwo"
+                            >
+                                Подробнее
+                            </button>
+
+                            <div class="collapse mt-3" id="spaceTwo">
+                                <div class="alert alert-info mb-0">
+                                    Телескоп зафиксировал редкое свечение в центральной
+                                    части туманности.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/3.png" class="card-img-top img-fluid" alt="Астронавт у лунной базы">
+
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="card-title h5">Лунная база</h2>
+
+                            <p class="card-text">
+                                Экипаж готовит оборудование к ночной смене на поверхности Луны.
+                            </p>
+
+                            <button
+                                type="button"
+                                class="btn btn-primary mt-auto align-self-start"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#spaceThree"
+                                aria-expanded="false"
+                                aria-controls="spaceThree"
+                            >
+                                Подробнее
+                            </button>
+
+                            <div class="collapse mt-3" id="spaceThree">
+                                <div class="alert alert-info mb-0">
+                                    Солнечные панели накопили достаточно энергии для следующего запуска.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="spaceModal" tabindex="-1" aria-labelledby="spaceModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="spaceModalTitle">
+                        Запрос в центр управления
+                    </h2>
+
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Закрыть"
+                    ></button>
+                </div>
+
+                <form>
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="modalEmail" class="form-label">Email</label>
+
+                            <input
+                                type="email"
+                                class="form-control"
+                                id="modalEmail"
+                                placeholder="Введите email"
+                                required
+                            >
+
+                            <div class="form-text">
+                                Мы отправим ответ на указанный адрес.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="modalPassword" class="form-label">Код доступа</label>
+
+                            <input
+                                type="password"
+                                class="form-control"
+                                id="modalPassword"
+                                placeholder="Код доступа"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="modalCheck">
+
+                            <label class="form-check-label" for="modalCheck">
+                                Получать новости экспедиции
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                            Закрыть
+                        </button>
+
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">
+                            Отправить
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
